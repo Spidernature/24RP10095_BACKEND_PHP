@@ -1,0 +1,27 @@
+html,body{height:100%}
+body{background:cyan; min-height:200vh}
+.navbar-brand{font-weight:600}
+.card-hover:hover{transform:translateY(-2px);box-shadow:0 0.5rem 1rem rgba(0,0,0,.15)}
+.btn-primary{box-shadow:none}
+.table thead th{background:#6c757d;color:#fff}
+.footer{color:#6c757d}
+/* Homepage enhancements */
+.hero{background:linear-gradient(135deg, #b0b3b8, #7a7f85); box-shadow:0 .5rem 1.5rem rgba(0,0,0,.15)}
+.feature-card{border:0; box-shadow:0 .25rem .75rem rgba(0,0,0,.05); transition:transform .2s ease, box-shadow .2s ease}
+.feature-card:hover{transform:translateY(-4px); box-shadow:0 .75rem 2rem rgba(0,0,0,.12)}
+.stat-box{background:#fff; box-shadow:0 .25rem .75rem rgba(0,0,0,.07);}
+.btn-success{box-shadow:none}
+.btn-outline-primary:hover{color:#fff}
+
+/* Replace blues with silver/gray accents */
+.navbar.bg-primary{background-color:#343a40 !important}
+.btn-primary{background-color:#6c757d;border-color:#6c757d}
+.btn-primary:hover{background-color:#5a6268;border-color:#545b62}
+.btn-outline-primary{color:#6c757d;border-color:#6c757d}
+.btn-outline-primary:hover{background-color:#6c757d;border-color:#6c757d}
+.btn-info{background-color:#adb5bd;border-color:#adb5bd;color:#212529}
+.btn-info:hover{background-color:#9aa3ab;border-color:#9aa3ab;color:#212529}
+
+/* Long footer styling */
+footer{padding-top:3rem; padding-bottom:3rem; min-height:220px}
+footer .container{max-width:1140px}
